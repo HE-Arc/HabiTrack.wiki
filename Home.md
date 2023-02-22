@@ -5,6 +5,7 @@
 
 # Analyse
 - [Cahier des charges](Cahier-des-charges)
+- [Spécifications détaillées](Spécifications-detaillées)
 
 # Conception
 - [Schéma de base de données](Schéma-de-base-de-données)
