@@ -1,4 +1,4 @@
-### Membres
+# Membres
 - Titus Abele
 - Benjamin Mouchet
 - Guillaume Mouchet
