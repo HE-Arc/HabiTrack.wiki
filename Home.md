@@ -14,5 +14,5 @@
 - [Maquettes](Maquettes)
 
 # Présentation
- - slides : coming soon...
+- [HabiTrack.pptx](https://github.com/HE-Arc/HabiTrack/files/11381428/HabiTrack.pptx)
 
